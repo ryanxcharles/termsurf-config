@@ -39,6 +39,3 @@ keybind = ctrl+shift+l=next_tab
 
 # Zoom current split (toggle)
 keybind = ctrl+shift+z=toggle_split_zoom
-
-# Kill current pane
-keybind = cmd+shift+w=close_surface
