@@ -3,13 +3,23 @@
 # Then set this to the exact theme name shown by your Ghostty:
 theme = tokyonight
 
+# --- Colors ---
+unfocused-split-opacity = 0.85
+unfocused-split-fill = 050505
+background = 222436
+foreground = e0e5fa
+
+# --- Cursor ---
+cursor-color = FA8603
+cursor-text = FFFFFF
+
 # --- Font ---
 font-family = "JetBrainsMono Nerd Font"
 font-size = 11
 
 # --- Shell / program + env ---
 env = XDG_CONFIG_HOME=/Users/ryan/.config
-# command = /opt/homebrew/bin/nu --login
+command = /opt/homebrew/bin/nu --login
 
 # Splits (Ghostty can't set "Cells = 100" like WezTerm)
 keybind = cmd+j=new_split:down
