@@ -22,10 +22,10 @@ env = XDG_CONFIG_HOME=/Users/ryan/.config
 command = /opt/homebrew/bin/nu --login
 
 # Splits (Ghostty can't set "Cells = 100" like WezTerm)
-keybind = cmd+j=new_split:down
-keybind = cmd+k=new_split:up
-keybind = cmd+l=new_split:right
-keybind = cmd+h=new_split:left
+keybind = cmd+down=new_split:down
+keybind = cmd+up=new_split:up
+keybind = cmd+right=new_split:right
+keybind = cmd+left=new_split:left
 
 # Navigate splits (pane focus)
 keybind = ctrl+l=goto_split:right
