@@ -4,8 +4,12 @@
 theme = tokyonight
 
 # --- Colors ---
-unfocused-split-opacity = 0.85
+unfocused-split-opacity = 1.00
 unfocused-split-fill = 050505
+focused-split-border-color = 7dcfff
+unfocused-split-border-color = 565f89
+unfocused-split-saturation = 0.8
+split-border-width = 2
 background = 222436
 foreground = e0e5fa
 
