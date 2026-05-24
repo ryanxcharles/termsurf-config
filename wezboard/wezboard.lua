@@ -27,7 +27,7 @@ local config = {
       mods = "CMD",
       action = wezboard.action.SplitPane({
         direction = "Left",
-        size = { Cells = 100 },
+        size = { Cells = 135 },
       }),
     },
     -- Split right shortcut
@@ -36,7 +36,7 @@ local config = {
       mods = "CMD",
       action = wezboard.action.SplitPane({
         direction = "Right",
-        size = { Cells = 100 },
+        size = { Cells = 135 },
       }),
     },
 
@@ -134,7 +134,7 @@ local config = {
     { key = "Enter", mods = "SHIFT", action = wezboard.action({ SendString = "\x1b\r" }) },
   },
 
-  font_size = 11,
+  font_size = 12,
 
   -- colors = config_colors_active,
   -- color_scheme = "Tokyo Night Storm",
@@ -169,13 +169,14 @@ local config = {
     },
   },
 
-  use_fancy_tab_bar = true,
+  use_fancy_tab_bar = false,
+  tab_max_width = 32,
 
   -- Window background opacity setting for dimming
   window_background_opacity = 1.0, -- Set the default active window opacity
 
   -- Remove title bar, but keep resize borders
-  window_decorations = "RESIZE",
+  -- window_decorations = "RESIZE",
 
   -- Dim inactive panes to make the active one stand out
   inactive_pane_hsb = {
@@ -203,6 +204,10 @@ local config = {
     button_bg = "#2E3440", -- Matches background
     button_hover_fg = "#FFFFFF", -- Brighter text when hovering
     button_hover_bg = "#5f87af", -- Matches active tab background when hovering
+
+    -- Font
+    font = wezboard.font("JetBrains Mono"),
+    font_size = 12,
   },
 
   initial_cols = 160, -- number of character cells wide
@@ -212,9 +217,16 @@ local config = {
   default_prog = {
     "env",
     "XDG_CONFIG_HOME=/Users/ryan/.config",
-    "/opt/homebrew/bin/nu",
-    "--login",
+    "/Users/ryan/.cargo/bin/shannon",
+    -- "/usr/local/bin/shannon",
+    -- "/Users/ryan/dev/shannon/target/release/shannon",
   },
+  -- default_prog = {
+  --   "env",
+  --   "XDG_CONFIG_HOME=/Users/ryan/.config",
+  --   "/opt/homebrew/bin/nu",
+  --   "--login",
+  -- },
 
   mouse_bindings = {
     -- disable default left-click behavior (so plain click won’t open link)
